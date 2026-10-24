@@ -120,6 +120,22 @@ with open(lock_path, "w", encoding="utf-8") as f:
 PY
 }
 
+# .agents/skills/ — копия библиотеки, в git проекта не нужна (правило 11).
+# Дописывается один раз, при установке набора.
+ensure_gitignore() {
+  local root="$1"
+  [ -d "$root/.git" ] || return 0
+  local gi="$root/.gitignore"
+  if [ -f "$gi" ] && grep -qxF '.agents/skills/' "$gi"; then return 0; fi
+  if [ -f "$gi" ]; then
+    [ -n "$(tail -c1 "$gi")" ] && echo >> "$gi"      # файл без перевода строки в конце
+    printf '\n# скилы OpenCode: копия из библиотеки, ставится ./sync.sh install\n.agents/skills/\n' >> "$gi"
+  else
+    printf '# скилы OpenCode: копия из библиотеки, ставится ./sync.sh install\n.agents/skills/\n' > "$gi"
+  fi
+  echo "  .gitignore: добавлено .agents/skills/"
+}
+
 lock_names() {  # имена скилов из замка проекта
   [ -f "$LOCK" ] || return 0
   "$PY" -c 'import json,sys; print("\n".join(json.load(open(sys.argv[1]))["skills"]))' "$LOCK"
@@ -238,6 +254,7 @@ cmd_install() {
     printf '%s\t%s\t%s\n' "$s" "${src#$LIB/skills/}" "$(dir_hash "$src")" >> "$listfile"
   done
   if [ -z "$dry" ]; then
+    ensure_gitignore "$PATH_VAL"
     lock_write "$LOCK" "$MF_NAME" "$listfile"
   fi
   rm -f "$listfile"
