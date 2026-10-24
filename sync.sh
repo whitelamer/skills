@@ -99,7 +99,7 @@ dir_hash() {
 
 lock_write() {  # $1 — файл замка, $2 — имя проекта, $3 — файл со списком «имя\tисточник\thash»
   "$PY" - "$1" "$2" "$3" <<'PY'
-import sys, json, datetime
+import sys, json, datetime, os
 lock_path, project, listfile = sys.argv[1], sys.argv[2], sys.argv[3]
 skills = {}
 for line in open(listfile, encoding="utf-8"):
@@ -108,11 +108,21 @@ for line in open(listfile, encoding="utf-8"):
         continue
     name, source, h = line.split("\t")
     skills[name] = {"source": source, "sha256": h}
+skills = dict(sorted(skills.items()))
+# Состав не изменился — файл не трогаем, иначе каждый install пачкает git
+# только из-за отметки времени.
+if os.path.isfile(lock_path):
+    try:
+        old = json.load(open(lock_path, encoding="utf-8"))
+        if old.get("skills") == skills and old.get("project") == project:
+            sys.exit(0)
+    except (ValueError, OSError):
+        pass
 data = {
     "project": project,
     "library": "ssh://git@192.168.0.183:2222/whitelamer/skills.git",
     "syncedAt": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
-    "skills": dict(sorted(skills.items())),
+    "skills": skills,
 }
 with open(lock_path, "w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=2)
