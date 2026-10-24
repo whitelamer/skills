@@ -1,5 +1,12 @@
-# Манифест: какие скилы нужны этому проекту.
+# Манифест глобального набора: что разрешено держать вне проектов.
 # Установка: ~/Sources/Self_Dev/skills/sync.sh install global
+#
+# Шесть скилов oh-my-embedded (embedded-engineer, embedded-review,
+# component-sourcer, circuit-simulator, firmware-debugger, pcb-designer)
+# уже лежат глобально в ~/.config/opencode/skills и подключают MCP-инструменты.
+# В список ниже они не входят: копия в ~/.agents/skills дала бы дубль в списке
+# скилов и двойную плату контекстом. Копии для восстановления — в
+# skills/curated/, итого глобальный минимум = 20 + 6 = 26 скилов.
 
 project: global
 path: ~/.agents
@@ -7,12 +14,6 @@ skills_dir: ~/.agents/skills
 stack: "любой"
 description: "Глобальный минимум: то, что нужно в любой сессии"
 skills:
-  - embedded-engineer
-  - embedded-review
-  - component-sourcer
-  - circuit-simulator
-  - firmware-debugger
-  - pcb-designer
   - esp32-firmware-engineer
   - stm32-baremetal
   - freertos

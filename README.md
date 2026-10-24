@@ -12,13 +12,16 @@
 ```
 skills/terminal-skills/   1057 скилов — зеркало github.com/TerminalSkills/skills
 skills/curated/           40 скилов — проверенные копии своего приоритета
+skills/local/            158 скилов — снимок того, что стояло глобально до перехода
 projects/<проект>.yaml    манифест: какие скилы нужны этому проекту
 sync.sh                   доставка скилов в проект по манифесту
 mirror.sh                 обновление зеркала из upstream
 tools/catalog.py          сборка CATALOG.tsv
 CATALOG.tsv               плоский список всех скилов: имя, источник, версия, оценка, описание
-SOURCES.md                откуда взят каждый проверенный скил, хеши
+SOURCES.md                откуда взят каждый скил вне зеркала, хеши
 ```
+
+Скил берётся по имени в порядке: `curated/` → `terminal-skills/` → `local/`.
 
 Скил — это каталог с `SKILL.md` (YAML-заголовок `name` + `description`, дальше
 инструкции). OpenCode сканирует `.opencode/skills`, `.claude/skills`,
@@ -68,7 +71,7 @@ grep -i "websocket" ~/Sources/Self_Dev/skills/CATALOG.tsv
 
 | манифест | стек | скилов |
 |---|---|---|
-| `global` | глобальный минимум (в `~/.agents/skills`) | 26 |
+| `global` | глобальный минимум (в `~/.agents/skills`) | 20 (+6 в `~/.config/opencode/skills`) |
 | `wifi_optic_head` | C, ESP-IDF, CMake, FreeRTOS | 19 |
 | `optic_head_web_ui` | Python stdlib, HTML, CSS | 3 |
 | `uzbekistan_airways_bot` | Python, python-telegram-bot, pandas, SQLite | 6 |

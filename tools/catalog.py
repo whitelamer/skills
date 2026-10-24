@@ -11,6 +11,7 @@ import sys
 
 LIB = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCES = [("curated", os.path.join(LIB, "skills", "curated")),
+           ("local", os.path.join(LIB, "skills", "local")),
            ("terminal-skills", os.path.join(LIB, "skills", "terminal-skills"))]
 
 

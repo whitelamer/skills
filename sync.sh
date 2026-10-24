@@ -9,8 +9,9 @@
 #   ./sync.sh verify <проект>      сверить содержимое проекта с библиотекой
 #
 # Манифесты лежат в projects/<проект>.yaml.
-# Откуда берётся скил: сначала skills/curated/<имя> (проверенные копии),
-# если там нет — skills/terminal-skills/<имя> (зеркало TerminalSkills).
+# Откуда берётся скил: skills/curated/<имя> (проверенные копии) →
+# skills/terminal-skills/<имя> (зеркало TerminalSkills) → skills/local/<имя>
+# (локальный снимок того, что было установлено раньше).
 #
 # Ставится копия в <проект>/.agents/skills/<имя> — путь, который OpenCode
 # сканирует. Глобальный набор (~/.agents/skills) не затрагивается.
@@ -20,6 +21,7 @@ set -euo pipefail
 LIB="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 MANIFESTS="$LIB/projects"
 CURATED="$LIB/skills/curated"
+LOCAL="$LIB/skills/local"
 MIRROR="$LIB/skills/terminal-skills"
 PY="${PYTHON:-python3}"
 
@@ -84,6 +86,7 @@ mf_load() {
 resolve_skill() {
   if [ -d "$CURATED/$1" ]; then echo "$CURATED/$1"; return 0; fi
   if [ -d "$MIRROR/$1" ]; then echo "$MIRROR/$1"; return 0; fi
+  if [ -d "$LOCAL/$1" ]; then echo "$LOCAL/$1"; return 0; fi
   return 1
 }
 
