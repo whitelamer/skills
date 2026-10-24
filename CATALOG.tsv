@@ -94,6 +94,7 @@ design-game-encounters	local			Design, implement, tune, or test Three.js action-
 desktop-commander-overview	local			Use for Desktop Commander MCP capabilities — persistent shells and REPLs, long-running processes, filesystem beyond the workspace, structured files (.xlsx, .docx, .pdf, images) and
 dialogue-systems	local			Build branching dialogue and narrative — a node/choice graph with conditions, variables, and localization hooks — and choose between authoring tools Ink and Yarn Spinner or a custo
 differential-review	local			Performs security-focused differential review of code changes (PRs, commits, diffs). Adapts analysis depth to codebase size, uses git history for context, calculates blast radius, 
+docx	local			Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). Triggers include: any mention of "Word doc", "word document", ".docx", or 
 dwarf-debug-format	local			DWARF debug format skill for understanding debug information. Use when inspecting DWARF sections with dwarfdump, working with split DWARF (.dwo files), setting up debuginfod for re
 ebitengine-game	local			Create, improve, debug and package playable 2D games in Go with Ebitengine (github.com/hajimehoshi/ebiten/v2). Use for Ebitengine game requests: game design translated into a compl
 elf-inspection	local			ELF binary inspection skill for Linux. Use when examining ELF executables or shared libraries with readelf, objdump, nm, or ldd to understand symbol visibility, section layout, dyn
@@ -163,6 +164,8 @@ rpg	local			Build an RPG: stats and leveling, inventory and equipment, quests, b
 rust-pro	local			Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready systems programming.
 sarif-parsing	local			Parse, analyze, and process SARIF (Static Analysis Results Interchange Format) files. Use when reading security scan results, aggregating findings from multiple tools, deduplicatin
 save-systems	local			Design save/load for game state — choosing what to serialize, file formats, save slots, atomic crash-safe writes, schema versioning and migration, and autosave. Engine-neutral. Use
+semgrep	local			Run Semgrep static analysis for fast security scanning and pattern matching. Use when asked to scan code with Semgrep, write custom YAML rules, find vulnerabilities quickly, use ta
+shadcn-ui	local			Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, and best practices.
 shader-programming	local			Write game shaders from cross-engine fundamentals — the vertex→fragment pipeline, coordinate spaces, UV math, and common 2D/3D effects (tint, UV scroll, dissolve, outline, fresnel 
 ship-web-games	local			Package, deploy, and verify a playable Three.js or web game. Use for release builds, asset delivery, private/public deployment, production smoke tests, browser proof, release notes
 steam-publish	local			Publish or update a game on Steam with Steamworks and SteamPipe: configure depots and packages, upload builds with steamcmd, set a build live on a branch, and run the release check
