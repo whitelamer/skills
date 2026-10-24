@@ -1,0 +1,17 @@
+# Манифест: какие скилы нужны этому проекту.
+# Установка: ~/Sources/Self_Dev/skills/sync.sh install Rus_Game_RTS
+
+project: Rus_Game_RTS
+path: ~/Sources/Self_Dev/Rus_Game_RTS
+stack: "TypeScript, Babylon.js, Rust/Wasm"
+description: "RTS: движок на Babylon.js, ядро на Rust/Wasm"
+skills:
+  - babylonjs
+  - rust
+  - wasm
+  - typescript
+  - game-feel
+  - camera-systems
+  - performance-optimization
+  - level-design
+  - game-ai

@@ -1,0 +1,48 @@
+{
+  "version": "2.0.0",
+  "skillHash": "sha256:e7dd3d6c4c5a8c4162138375649e79d081960e131bcc0cad65202a514244c4a4",
+  "scoredAt": "2026-10-01T20:01:05.242Z",
+  "backend": "ollama",
+  "model": "gpt-oss:20b-64k",
+  "quality": {
+    "score": 100,
+    "dimensions": {
+      "clarity": "PASS",
+      "completeness": "PASS",
+      "conciseness": "PASS",
+      "actionability": "PASS",
+      "crossPlatform": "PASS",
+      "examples": "PASS"
+    },
+    "issues": []
+  },
+  "security": {
+    "verdict": "SAFE",
+    "issues": []
+  },
+  "impact": {
+    "multiplier": 0,
+    "baselineAvg": 0,
+    "treatmentAvg": 0,
+    "scenarios": [
+      {
+        "name": "exact-match-png",
+        "baseline": 0,
+        "treatment": 0,
+        "rationale": "Both responses fail to provide the required JSON object with the specified keys and values."
+      },
+      {
+        "name": "jpeg-tolerance",
+        "baseline": 0,
+        "treatment": 0,
+        "rationale": "Both responses lack the required invocation and JSON details."
+      },
+      {
+        "name": "resize-ignore",
+        "baseline": 0,
+        "treatment": 0,
+        "rationale": "Response A fails to meet the tolerance requirement, while Response B's compliance is unclear."
+      }
+    ]
+  }
+}

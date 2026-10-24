@@ -1,0 +1,16 @@
+# Манифест: какие скилы нужны этому проекту.
+# Установка: ~/Sources/Self_Dev/skills/sync.sh install Drone_Zone_Godot
+
+project: Drone_Zone_Godot
+path: ~/Sources/MY_HOME_Dev/Drone_Zone_Godot
+stack: "Godot 4.7, C#"
+description: "Игра droneVSzone: полоса препятствий, дроны"
+skills:
+  - godot
+  - godot-csharp
+  - godot-3d-essentials
+  - godot-animation
+  - godot-physics
+  - godot-ui-control
+  - game-feel
+  - level-design

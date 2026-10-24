@@ -1,0 +1,27 @@
+# Манифест: какие скилы нужны этому проекту.
+# Установка: ~/Sources/Self_Dev/skills/sync.sh install wifi_optic_head
+
+project: wifi_optic_head
+path: ~/Sources/MeraQ_signal/wifi_optic_head
+stack: "C, ESP-IDF, CMake, FreeRTOS"
+description: "Оптоголовка на ESP32: прошивка, OTA, разделы, сборка образа"
+skills:
+  - esp32-firmware-engineer
+  - stm32-baremetal
+  - freertos
+  - spi-i2c-baremetal
+  - uart-serial-baremetal
+  - linker-scripts
+  - openocd-jtag
+  - datasheet-and-refmanual-reading
+  - baremetal-startup
+  - gpio-baremetal
+  - timers-pwm-baremetal
+  - dma-baremetal
+  - mmio-and-bit-manipulation
+  - interrupts-and-exceptions-baremetal
+  - low-power-embedded
+  - adc-dac-baremetal
+  - embedded-review
+  - firmware-debugger
+  - cmake

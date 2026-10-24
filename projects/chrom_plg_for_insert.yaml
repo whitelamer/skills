@@ -1,0 +1,11 @@
+# Манифест: какие скилы нужны этому проекту.
+# Установка: ~/Sources/Self_Dev/skills/sync.sh install chrom_plg_for_insert
+
+project: chrom_plg_for_insert
+path: ~/Sources/AVIA_Bilets/chrom_plg_for_insert
+stack: "JS, Chrome MV3, playwright-core"
+description: "Расширение Chrome для вставки данных в формы"
+skills:
+  - chrome-extension
+  - frontend-design
+  - api-tester

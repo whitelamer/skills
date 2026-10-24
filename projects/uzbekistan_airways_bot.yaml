@@ -1,0 +1,14 @@
+# Манифест: какие скилы нужны этому проекту.
+# Установка: ~/Sources/Self_Dev/skills/sync.sh install uzbekistan_airways_bot
+
+project: uzbekistan_airways_bot
+path: ~/Sources/AVIA_Bilets/uzbekistan_airways_bot
+stack: "Python 3.13, python-telegram-bot, pandas, SQLite"
+description: "Телеграм-бот авиабилетов: рассылки, расписания, Excel"
+skills:
+  - telegram-bot-builder
+  - pytest
+  - ruff
+  - uv
+  - sqlite
+  - pandas

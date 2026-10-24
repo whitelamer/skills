@@ -1,0 +1,14 @@
+# Манифест: какие скилы нужны этому проекту.
+# Установка: ~/Sources/Self_Dev/skills/sync.sh install 3d_models_preview
+
+project: 3d_models_preview
+path: ~/Sources/Self_Dev/3d_models_preview
+stack: "three.js, playwright"
+description: "Витрина 3D-моделей"
+skills:
+  - threejs
+  - threejs-gltf-loading
+  - threejs-materials-lighting
+  - threejs-scene-setup
+  - performance-optimization
+  - frontend-design

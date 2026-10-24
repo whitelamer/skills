@@ -1,0 +1,14 @@
+# Манифест: какие скилы нужны этому проекту.
+# Установка: ~/Sources/Self_Dev/skills/sync.sh install glb_explorer
+
+project: glb_explorer
+path: ~/Sources/Self_Dev/glb_explorer
+stack: "three.js, playwright"
+description: "Просмотрщик GLB-моделей"
+skills:
+  - threejs
+  - threejs-gltf-loading
+  - threejs-materials-lighting
+  - threejs-scene-setup
+  - performance-optimization
+  - frontend-design

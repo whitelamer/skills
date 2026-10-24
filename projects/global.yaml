@@ -1,0 +1,35 @@
+# Манифест: какие скилы нужны этому проекту.
+# Установка: ~/Sources/Self_Dev/skills/sync.sh install global
+
+project: global
+path: ~/.agents
+skills_dir: ~/.agents/skills
+stack: "любой"
+description: "Глобальный минимум: то, что нужно в любой сессии"
+skills:
+  - embedded-engineer
+  - embedded-review
+  - component-sourcer
+  - circuit-simulator
+  - firmware-debugger
+  - pcb-designer
+  - esp32-firmware-engineer
+  - stm32-baremetal
+  - freertos
+  - spi-i2c-baremetal
+  - uart-serial-baremetal
+  - linker-scripts
+  - openocd-jtag
+  - datasheet-and-refmanual-reading
+  - baremetal-startup
+  - gpio-baremetal
+  - timers-pwm-baremetal
+  - dma-baremetal
+  - mmio-and-bit-manipulation
+  - interrupts-and-exceptions-baremetal
+  - low-power-embedded
+  - adc-dac-baremetal
+  - git-commit-pro
+  - docker-helper
+  - systemd
+  - threejs

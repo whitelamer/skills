@@ -1,0 +1,7 @@
+{
+  "upstream": "https://github.com/TerminalSkills/skills.git",
+  "commit": "20719c32fa1cc0bf4598bd3d2c75c058f8c19ddd",
+  "commitDate": "2026-10-22",
+  "skills": 1057,
+  "note": "зеркало без правок; обновляется ./mirror.sh"
+}

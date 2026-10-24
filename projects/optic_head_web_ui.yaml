@@ -1,0 +1,11 @@
+# Манифест: какие скилы нужны этому проекту.
+# Установка: ~/Sources/Self_Dev/skills/sync.sh install optic_head_web_ui
+
+project: optic_head_web_ui
+path: ~/Sources/MeraQ_signal/optic_head_web_ui
+stack: "Python 3 (stdlib), HTML, CSS"
+description: "Макет веб-интерфейса оптоголовки: статика + mock-сервер"
+skills:
+  - frontend-design
+  - web-design-guidelines
+  - ruff
