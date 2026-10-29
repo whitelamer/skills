@@ -1,0 +1,11 @@
+project: Airways_parser
+path: ~/Sources/AVIA_Bilets/Airways_parser
+skills_dir: .agents/skills
+stack: "python"
+description: "Набор для парсера Uzbekistan Airways"
+skills:
+  - git-commit-pro
+  - docker-helper
+  - systemd
+  - embedded-engineer
+  - context7

@@ -11,7 +11,7 @@
 
 ```
 skills/terminal-skills/   1057 скилов — зеркало github.com/TerminalSkills/skills
-skills/curated/           40 скилов — проверенные копии своего приоритета
+skills/curated/           43 скила — проверенные копии своего приоритета
 skills/local/            158 скилов — снимок того, что стояло глобально до перехода
 projects/<проект>.yaml    манифест: какие скилы нужны этому проекту
 sync.sh                   доставка скилов в проект по манифесту
@@ -76,7 +76,7 @@ grep -i "websocket" ~/Sources/Self_Dev/skills/CATALOG.tsv
 
 | манифест | стек | скилов |
 |---|---|---|
-| `global` | глобальный минимум (в `~/.agents/skills`) | 20 (+6 в `~/.config/opencode/skills`) |
+| `global` | глобальный минимум (в `~/.agents/skills`) | 21 (+6 в `~/.config/opencode/skills`) |
 | `wifi_optic_head` | C, ESP-IDF, CMake, FreeRTOS | 19 |
 | `optic_head_web_ui` | Python stdlib, HTML, CSS | 3 |
 | `uzbekistan_airways_bot` | Python, python-telegram-bot, pandas, SQLite | 6 |
@@ -104,7 +104,9 @@ git diff --stat           # посмотреть объём правок
 ## Правила библиотеки
 
 - Глобально — только `projects/global.yaml`. Новый скил глобально не ставим;
-  он идёт в манифест проекта.
+  он идёт в манифест проекта. Исключение по прямому указанию владельца —
+  `ub-mode`: дисциплина написания кода нужна в любом проекте, поэтому она
+  в глобальном наборе, а не в десяти манифестах.
 - `skills-lock.json` коммитится в проект вместе с `.agents/skills/`:
   набор зафиксирован, видно, что изменилось.
 - Проверенную копию кладём в `skills/curated/`, если скила нет в зеркале или

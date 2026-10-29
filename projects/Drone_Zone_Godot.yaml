@@ -3,14 +3,35 @@
 
 project: Drone_Zone_Godot
 path: ~/Sources/MY_HOME_Dev/Drone_Zone_Godot
-stack: "Godot 4.7, C#"
-description: "Игра droneVSzone: полоса препятствий, дроны"
+stack: "Godot 4.7, C#, Jolt, Android (GL Compatibility)"
+description: "droneVSzone — FPV-дрон против летающих крипов, 3D, бой, Android"
 skills:
+  # ядро Godot
   - godot
   - godot-csharp
   - godot-3d-essentials
   - godot-animation
   - godot-physics
   - godot-ui-control
+  - godot-nodes-scenes
+  - godot-signals-groups
+  - godot-shaders
+  - godot-audio
+  - godot-export
+  # дизайн и поведение
   - game-feel
   - level-design
+  - game-ai
+  - ai-behavior-trees-utility-ai
+  - camera-systems
+  - performance-optimization
+  # шейдеры и 3D, движко-нейтральные
+  - shader-programming
+  - 3d-sky-background
+  - 3d-high-resolution-textures
+  - 3d-high-poly-models
+  # аудио и ассеты
+  - audio-design
+  - blender-lpm-skill
+  # код
+  - csharp-pro

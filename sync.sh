@@ -120,7 +120,7 @@ if os.path.isfile(lock_path):
         pass
 data = {
     "project": project,
-    "library": "ssh://git@192.168.0.183:2222/whitelamer/skills.git",
+    "library": "ssh://git@whitelamer.duckdns.org:2222/whitelamer/skills.git",
     "syncedAt": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
     "skills": skills,
 }
