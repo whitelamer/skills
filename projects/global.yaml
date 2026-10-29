@@ -6,7 +6,11 @@
 # уже лежат глобально в ~/.config/opencode/skills и подключают MCP-инструменты.
 # В список ниже они не входят: копия в ~/.agents/skills дала бы дубль в списке
 # скилов и двойную плату контекстом. Копии для восстановления — в
-# skills/curated/, итого глобальный минимум = 20 + 6 = 26 скилов.
+# skills/curated/, итого глобальный минимум = 21 + 6 = 27 скилов.
+#
+# ub-mode добавлен по прямому указанию владельца 29.10.2026: это дисциплина
+# написания кода (сначала работает, потом правильно, потом практика), нужна
+# в любом проекте, поэтому лежит в глобальном наборе, а не в манифестах.
 
 project: global
 path: ~/.agents
@@ -14,23 +18,6 @@ skills_dir: ~/.agents/skills
 stack: "любой"
 description: "Глобальный минимум: то, что нужно в любой сессии"
 skills:
-  - esp32-firmware-engineer
-  - stm32-baremetal
-  - freertos
-  - spi-i2c-baremetal
-  - uart-serial-baremetal
-  - linker-scripts
-  - openocd-jtag
-  - datasheet-and-refmanual-reading
-  - baremetal-startup
-  - gpio-baremetal
-  - timers-pwm-baremetal
-  - dma-baremetal
-  - mmio-and-bit-manipulation
-  - interrupts-and-exceptions-baremetal
-  - low-power-embedded
-  - adc-dac-baremetal
   - git-commit-pro
-  - docker-helper
   - systemd
-  - threejs
+  - ub-mode

@@ -22,6 +22,11 @@ skills:
   - interrupts-and-exceptions-baremetal
   - low-power-embedded
   - adc-dac-baremetal
+  - embedded-engineer
   - embedded-review
-  - firmware-debugger
+  - circuit-simulator
+  - docker-helper
   - cmake
+  - firmware-debugger
+  - wifi-optic-ota-publish
+  - wifi-optic-ota-update
