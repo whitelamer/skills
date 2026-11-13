@@ -1306,3 +1306,8 @@ flutter-setup-localization	curated: flutter/agent-plugins (skills.sh)			flutter_
 flutter-animating-apps	curated: flutter/agent-plugins (skills.sh)			Implicit, explicit, Hero and physics-based animations; controllers, tickers, dispose.
 flutter-dart-code-review	curated: affaan-m/ecc			Library-agnostic Flutter/Dart review checklist: widgets, state, performance, accessibility, security, clean architecture.
 state-management-riverpod	curated: zakariaf/flutter-skills			Riverpod 3.x state discipline: one Notifier/AsyncNotifier ViewModel, immutable state, single write path, ref.watch/.select vs read vs listen; bans legacy providers and get_it.
+postgres	curated: planetscale/database-skills			Postgres operations: connections, schema design, index optimization, memory, monitoring, backup/recovery, extensions. References per topic.
+postgres-pro	curated: jeffallan/claude-skills			Advanced Postgres: JSONB, performance tuning, replication, maintenance, extensions. Deep references for production work.
+postgresql-optimization	curated: github/awesome-copilot			Query and index optimization for PostgreSQL: EXPLAIN plans, index selection, avoiding sequential scans on large tables.
+postgresql-code-review	curated: github/awesome-copilot			Review checklist for PostgreSQL code: DDL style, constraints, indexes, security of functions, migrations.
+database-optimizer	curated: jeffallan/claude-skills			Database performance work: query optimization, index strategies, tuning parameters, monitoring analysis (Postgres and MySQL).

@@ -1,0 +1,21 @@
+# Манифест: какие скилы нужны этому проекту.
+# Установка: ~/Sources/Self_Dev/skills/sync.sh install askug_mobile_api
+#
+# API — C#/.NET 10 над PostgreSQL. Логика в функциях схемы app (ADR-017), поэтому половина
+# набора — про Postgres: планы запросов, индексы, ревью SQL, тюнинг.
+# Скилы лежат в библиотеке (skills/curated/), в репозитории их нет:
+# sync.sh ставит копии в <проект>/.agents/skills/<имя>, .agents/ в .gitignore.
+
+project: askug_mobile_api
+path: ~/Sources/MeraQ_signal/ASKUG.mobile.api
+stack: "C#/.NET 10, ASP.NET Minimal API, Npgsql+Dapper, PostgreSQL 18"
+description: "REST API приложения «Мера Газ» над АСКУГ (толстая БД, тонкий API)"
+skills:
+  # Postgres: как писать и как проверять
+  - postgres
+  - postgres-pro
+  - postgresql-optimization
+  - postgresql-code-review
+  - database-optimizer
+  # безопасность перед деплоем
+  - security-audit
