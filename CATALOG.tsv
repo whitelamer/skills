@@ -1,42 +1,75 @@
 имя	источник	версия	оценка	описание
+adaptive-loops	curated			Self-healing and self-learning loops for AI agents. Auto-recover from errors, remember what works.
 adc-dac-baremetal	curated			Bare-metal ADC and DAC skill. Use when configuring analog sampling, DMA-driven ADC, calibration, or DAC output on MCUs. Activates on queries about ADC bare-metal, sampling time, DM
+agent-communication	curated			Структура и стиль ответов пользователю в Telegram. Минимизация итераций, максимум полезной информации с первого раза. Без AI-слога.
+api-cost-tracker	curated			Трекер расходов на API в реальном времени. Логирование каждого вызова, подсчёт стоимости, алерты при превышении лимита. Чтобы не проснуться с пустым балансом.
+auto-qa-gates	curated			Автоматические проверки качества перед ответом пользователю. 5 быстрых чеков, которые занимают 2 секунды в голове и предотвращают 90% ошибок.
+babylonjs-engine	curated			Babylon.js Game Engine skill for professional 3D game development and advanced rendering.
+babylonjs-v8	curated			Specialized knowledge for Babylon.js 8, focusing on WebGPU/WebGL2, coordinate systems, and modular package management.
 baremetal-startup	curated			Bare-metal startup skill for reset-to-main bring-up. Use when writing startup code, vector tables, .data/.bss init, stack setup, or crt0 for Cortex-M/RISC-V. Activates on queries a
+bash-defensive-patterns	curated			Comprehensive guidance for writing production-ready Bash scripts using defensive programming techniques and safety best practices.
+bash-linux	curated			Essential patterns and operator syntax for Bash on Linux and macOS.
 camera-systems	curated			Build game cameras that feel good — 2D follow with a deadzone, look-ahead, smoothing, and level-bounds clamping; 3D third-person orbit with collision and first-person look; plus mu
 chrome-extension	curated			Use this skill when building, debugging, or modifying Google Chrome extensions. Triggers on: any mention of ''Chrome extension'', ''browser extension'', ''manifest.json'', ''conten
 circuit-simulator	curated			(oh-my-embedded) Circuit simulation with ngspice. Power supply design, filter analysis, impedance matching, transient analysis. Requires ngspice installed.
 cmake	curated			CMake build system skill for C/C++ projects. Use when writing or refactoring CMakeLists.txt, configuring out-of-source builds, selecting generators (Ninja, Make, VS), managing targ
+code-review-facilitator	curated			Systematic code review for microcontroller projects with static analysis for Arduino/embedded code.
 component-sourcer	curated			(oh-my-embedded) Electronic component search, BOM optimization, alternative parts finder. Searches JLCPCB/LCSC, Nexar/Octopart catalogs.
+content-pipeline	curated			End-to-end content creation from idea to monetization.
+cost-aware-orchestrator	curated			Интеллектуальный выбор модели/инструмента с учётом цены и сложности задачи. Каждый tool call = деньги. Минимизируй стоимость без потери качества.
 datasheet-and-refmanual-reading	curated			Datasheet and reference manual reading skill for embedded engineers. Use when extracting pinouts, electrical limits, register maps, clock trees, or timing from MCU documentation. A
+decision-framework	curated			Быстрый фреймворк для принятия решений. Выбор инструмента, подхода, стратегии за <5 секунд. Минимизация analysis paralysis.
 dma-baremetal	curated			Bare-metal DMA skill for memory-peripheral transfers. Use when configuring DMA channels, circular mode, double buffering, or DMA IRQ completion. Activates on queries about DMA bare
 embedded-engineer	curated			(oh-my-embedded) Senior embedded systems engineer. ESP32/STM32, FreeRTOS, RF design, power management, peripheral interfaces. Use for any embedded/firmware/electronics/hardware que
 embedded-review	curated			(oh-my-embedded) Embedded firmware code review. Memory safety, ISR correctness, RTOS pitfalls, peripheral interfaces, C/C++ UB traps. Severity P0-P3.
+esp32-crash-review	curated			Analyze ESP32 crash reports, Guru Meditation errors, and panic dumps to determine root cause.
 esp32-firmware-engineer	curated			ESP32 firmware engineering for ESP-IDF projects. Write, review, and debug embedded C/C++ code involving FreeRTOS tasks/queues/timers, GPIO/I2C/SPI/UART/ADC/PWM peripherals, TWAI/CA
+esp32-master-agent	curated			Expert-level ESP32 embedded engineering agent for ESP-IDF, PlatformIO, hardware safety, and optimized C/C++ firmware.
 firmware-debugger	curated			(oh-my-embedded) Firmware debugging via GDB and serial monitor. Breakpoints, memory inspection, stack traces, JTAG/SWD. Requires debug probe.
 freertos	curated			FreeRTOS skill for embedded RTOS development. Use when creating tasks, managing priorities, using queues and mutexes, detecting stack overflows, configuring FreeRTOS via FreeRTOSCo
 frontend-design	curated			Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, or applications. Generates crea
 game-ai	curated			Design NPC and enemy decision-making with finite state machines, behavior trees, steering behaviors, and A* pathfinding — engine-neutral algorithms that pair with the detected engi
 game-feel	curated			Add "juice" and game feel that makes actions satisfying — screen shake, hit-stop/freeze frames, tweened/eased motion, squash & stretch, knockback, and layered audio-visual feedback
+github-publish-workflow	curated			Полный цикл публикации open-source проекта на GitHub — от инициализации до релиза v1.0.0. Включает создание логотипа, проверку валидности SVG, шаблон README, MIT лицензию, pre-comm
 godot-3d-essentials	curated			Set up a Godot 4.7 3D scene: Node3D transforms, Camera3D, lighting (DirectionalLight3D/OmniLight3D), WorldEnvironment for sky/ambient/tonemap/post, MeshInstance3D materials, and Gr
 godot-animation	curated			Animate in Godot 4.7 three ways: AnimationPlayer for keyframed clips (incl. Call Method tracks), AnimationTree with state machines and blend spaces for character animation, and Twe
 godot-csharp	curated			Use C#/.NET in Godot 4.7: partial classes extending nodes, the PascalCase lifecycle (_Ready/_Process/_PhysicsProcess), [Export] fields, [Signal] delegates as C# events, type-safe n
 godot-physics	curated			Use Godot 4.7 physics bodies and detection in 2D and 3D: RigidBody, StaticBody, Area, and CharacterBody; collision layers vs masks; contact/overlap signals; and raycasts (RayCast n
 godot-ui-control	curated			Build Godot 4.7 user interfaces with Control nodes: anchors and offsets for responsive layout, Container nodes (VBox/HBox/Grid/Margin) for automatic arrangement, Theme resources fo
 gpio-baremetal	curated			Bare-metal GPIO skill for pin configuration and interrupts. Use when configuring GPIO modes, alternate functions, pull resistors, or EXTI interrupts on STM32/nRF/ESP32-class MCUs. 
+harvest-usage	curated			Практическое использование Harvest для веб-скрейпинга: scrape, extract, crawl. Конкретные команды и примеры из жизни.
 interrupts-and-exceptions-baremetal	curated			Bare-metal interrupt and exception skill for Cortex-M NVIC. Use when writing ISRs, configuring priorities, handling HardFault, or measuring interrupt latency. Activates on queries 
 level-design	curated			Design and build playable levels — the blockout/whitebox-to-playable workflow, player metrics and grid layout, pacing and flow (tension/rest curve), gating and the critical path, a
 linker-scripts	curated			Linker script skill for embedded bare-metal targets. Use when writing or modifying GNU ld linker scripts, placing code and data in specific flash or RAM regions, understanding VMA 
 low-power-embedded	curated			Low-power embedded skill for sleep modes and energy optimization. Use when configuring MCU sleep/stop/standby, peripheral clock gating, wake-up sources, or measuring firmware curre
+memory-compactor	curated			Автоматическое сжатие памяти при заполнении. Группировка, дедупликация, архивация в скиллы. Чтобы не упираться в лимит 2.2K и не терять важное.
+memory-guardian	curated			Automatic memory preservation hooks for Hermes sessions.
 mmio-and-bit-manipulation	curated			MMIO and register access skill for bare-metal firmware. Use when accessing memory-mapped peripherals with volatile, bit masks, RMW patterns, or endianness concerns. Activates on qu
+network-restricted-hermes	curated			Configure Hermes Agent gateway platforms in DPI-restricted or censored networks — Telegram, Discord, and AI providers behind DPI/packet-inspection filters.
+omniroute-mastery	curated			Работа с OmniRoute: роутинг моделей,灰ые запросы, провайдеры, fallback, оптимизация расходов. Конкретные конфиги и команды.
 openocd-jtag	curated			OpenOCD skill for embedded hardware debugging. Use when configuring OpenOCD for JTAG or SWD targets, flashing firmware, connecting GDB to bare-metal targets, setting hardware watch
 pcb-designer	curated			(oh-my-embedded) PCB design with KiCad. Schematic capture, component placement, trace routing, DRC, Gerber export, JLCPCB BOM. Requires KiCad installed.
 performance-optimization	curated			Find and fix game performance problems methodically — measure with the engine profiler first, reason about the frame-time budget, locate the CPU-vs-GPU bottleneck, then apply the r
+post-mortem-analyzer	curated			Автоматический разбор провалов и дорогих операций. Замкнутый цикл обучения: ошибка → анализ → исправление → предотвращение.
+reflection-qa	curated			Reflection + Self-Correction + Quality Assurance протокол. Stop-Reflect-Correct-Verify-Deliver перед ответом на сложные задачи. Основан на Reflection Agent Pattern (Anthropic) + Se
+reflexive-trigger-boost	curated			Усилитель триггеров — активное сканирование контекста после каждого действия. Вместо 'если X, то Y' — 'после каждого шага проверь, а не пора ли?' Повышает частоту срабатывания скил
+russia-hacks	curated			Настройка прокси и работа с API из России: конфиги, подключения, альтернативы заблокированным сервисам.
+security-audit	curated			Аудит безопасности кода перед деплоем: проверка секретов, SQL injection, path traversal, зависимостей. Не дай агенту уронить продакшн.
+self-hosted-ai	curated			Запуск AI локально: Ollama, Llama 3, подключение к Telegram-ботам, n8n. Полный гайд от установки до продакшна.
+session-hygiene-plus	curated			Агрессивный контроль контекстного окна. Принудительное сжатие каждые 10-15 сообщений, мониторинг разбухания, превентивная очистка. Сэкономлено ~150K токенов на каждой гигиене.
+shader-fx	curated			GPU-accelerated shader effects framework on Babylon.js with composable graph-based post-processing.
+skill-trigger-system	curated			Проактивная система триггеров для скиллов. Контекстные/поведенческие/временные триггеры автоматически подгружают скилл → исполняют → выгружают. Как операционная система для навыков
 spi-i2c-baremetal	curated			Bare-metal SPI and I2C skill for serial peripheral buses. Use when implementing master-mode transfers, register read/write protocols, or debugging bus stalls. Activates on queries 
 stm32-baremetal	curated			STM32 bare-metal skill for CMSIS-only MCU projects. Use when scaffolding STM32 firmware without HAL, configuring clocks/RCC, using CMSIS headers, or building with arm-none-eabi-gcc
+substance-3d-texturing	curated			PBR texture creation and web-optimized export workflows using Substance 3D Painter.
+telegram-bot-patterns	curated			Паттерны Telegram-ботов на aiogram 3: FSM, middleware, rate limiting, SQLite WAL. Готовые сниппеты для быстрого старта.
 threejs	curated			Use when building or debugging interactive 3D scenes on the web with Three.js (scene/camera/renderer, lights/materials, GLTF loading, controls, performance). Helpful for designers 
 threejs-gltf-loading	curated			Load glTF/GLB models in three.js with GLTFLoader and play their skinned animations with AnimationMixer, including DRACO/Meshopt-compressed meshes and KTX2 textures. Use when import
 threejs-materials-lighting	curated			Light and shade a three.js scene: choose materials (MeshStandardMaterial PBR vs unlit MeshBasicMaterial), add ambient/hemisphere/directional/point/spot lights, turn on shadow maps,
 threejs-scene-setup	curated			Stand up a three.js scene: import maps and the three/addons path, the Scene/PerspectiveCamera/WebGLRenderer trio, the setAnimationLoop render loop, responsive resize, OrbitControls
 timers-pwm-baremetal	curated			Bare-metal timer and PWM skill. Use when configuring general-purpose timers for PWM, input capture, or periodic ticks without RTOS. Activates on queries about timer prescaler, PWM 
+tool-proficiency-tracker	curated			Мониторинг использования инструментов. Замечает когда слишком часто используешь один инструмент в ущерб другим. Предлагает альтернативы.
+trading-bot-deployment	curated			Patterns for deploying and running CEX trading bots (freqtrade, custom) in DPI-restricted environments — proxy configuration, exchange API access, WebSocket vs REST, and bot lifecy
 uart-serial-baremetal	curated			Bare-metal UART skill for serial console and debug. Use when configuring baud rate, polling or IRQ-driven TX/RX, or integrating DMA with UART. Activates on queries about UART bare-
 ub-mode	curated			Follow the reduced principles when writing or changing code. Every change follows First Make it Work, then Then Make it Right, then Follow Practice. Use when the user runs /ub-mode
 web-design-guidelines	curated			Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX", or "check my site against best practic
@@ -1260,3 +1293,15 @@ zipkin	terminal-skills	1.0.0	93	Deploy and configure Zipkin for distributed trac
 zod	terminal-skills	1.0.0	100	You are an expert in Zod, the TypeScript-first schema declaration and validation library. You help developers define schemas that validate data at runtime AND infer TypeScript type
 zoho	terminal-skills	1.0.0	93	Integrate and automate Zoho products. Use when a user asks to work with Zoho CRM, Zoho Books, Zoho Desk, Zoho Projects, Zoho Mail, or Zoho Creator, build custom integrations via Zo
 zustand	terminal-skills	1.1.0	93	Zustand is a small state-management library for React: a store is a hook, components subscribe to slices of it with selectors, and no context provider is needed. Use when a user as
+algorithms-expert	curated	1.0.0		Implements CS algorithms with Big-O and unit tests.
+layout-fixer	curated	1.0.0		Converts wrong-layout English text to Russian Cyrillic.
+flutter-apply-architecture-best-practices	curated: flutter/agent-plugins (skills.sh)			Layered Flutter architecture (UI/data, MVVM, ChangeNotifier), project structure, feature workflow. Use when structuring a project or refactoring for scale.
+flutter-riverpod-expert	curated: juparave/dotfiles			Riverpod 2025 best practices: Notifier/AsyncNotifier, family, autoDispose, riverpod_generator, anti-patterns. Use for state management and async data.
+flutter-building-layouts	curated: flutter/agent-plugins (skills.sh)			Compose Flutter layouts the framework way: constraints down / sizes up, structural widgets, adaptive layouts.
+flutter-build-responsive-layout	curated: flutter/agent-plugins (skills.sh)			LayoutBuilder, MediaQuery, Expanded/Flexible: layouts that adapt from phone to tablet.
+flutter-fix-layout-issues	curated: flutter/agent-plugins (skills.sh)			Diagnose and fix RenderFlex overflow and unbounded constraints without blanket scroll wrappers.
+flutter-implement-json-serialization	curated: flutter/agent-plugins (skills.sh)			fromJson/toJson with dart:convert, tolerant parsing of nullable and unknown fields.
+flutter-setup-declarative-routing	curated: flutter/agent-plugins (skills.sh)			MaterialApp.router with go_router: nested routes, deep links, auth guards.
+flutter-setup-localization	curated: flutter/agent-plugins (skills.sh)			flutter_localizations + intl + l10n.yaml, ARB files, gen-l10n, plurals.
+flutter-animating-apps	curated: flutter/agent-plugins (skills.sh)			Implicit, explicit, Hero and physics-based animations; controllers, tickers, dispose.
+flutter-dart-code-review	curated: affaan-m/ecc			Library-agnostic Flutter/Dart review checklist: widgets, state, performance, accessibility, security, clean architecture.

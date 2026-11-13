@@ -1,0 +1,28 @@
+# Манифест: какие скилы нужны этому проекту.
+# Установка: ~/Sources/Self_Dev/skills/sync.sh install askug_mobile
+#
+# Скилы лежат в библиотеке (skills/curated/flutter-*), а не в репозитории:
+# они пригодятся и другим Flutter-проектам, и в репозитории только мешают.
+# sync.sh ставит копии в <проект>/.agents/skills/<имя> — этот путь сканирует OpenCode;
+# .agents/ в репозиторий не попадает (.gitignore).
+
+project: askug_mobile
+path: ~/Sources/MeraQ_signal/ASKUG.mobile.apk
+stack: "Flutter 3.50, Dart 3.14, Riverpod, Android"
+description: "Мера Газ — приложение абонента умных узлов учёта газа (Мера Кью)"
+skills:
+  # архитектура и структура
+  - flutter-apply-architecture-best-practices
+  - flutter-riverpod-expert
+  # вёрстка
+  - flutter-building-layouts
+  - flutter-build-responsive-layout
+  - flutter-fix-layout-issues
+  # данные и навигация
+  - flutter-implement-json-serialization
+  - flutter-setup-declarative-routing
+  # локализация и движение
+  - flutter-setup-localization
+  - flutter-animating-apps
+  # приёмка
+  - flutter-dart-code-review
