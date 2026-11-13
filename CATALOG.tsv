@@ -1305,3 +1305,4 @@ flutter-setup-declarative-routing	curated: flutter/agent-plugins (skills.sh)			M
 flutter-setup-localization	curated: flutter/agent-plugins (skills.sh)			flutter_localizations + intl + l10n.yaml, ARB files, gen-l10n, plurals.
 flutter-animating-apps	curated: flutter/agent-plugins (skills.sh)			Implicit, explicit, Hero and physics-based animations; controllers, tickers, dispose.
 flutter-dart-code-review	curated: affaan-m/ecc			Library-agnostic Flutter/Dart review checklist: widgets, state, performance, accessibility, security, clean architecture.
+state-management-riverpod	curated: zakariaf/flutter-skills			Riverpod 3.x state discipline: one Notifier/AsyncNotifier ViewModel, immutable state, single write path, ref.watch/.select vs read vs listen; bans legacy providers and get_it.

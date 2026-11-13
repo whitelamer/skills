@@ -13,6 +13,7 @@ description: "Мера Газ — приложение абонента умны
 skills:
   # архитектура и структура
   - flutter-apply-architecture-best-practices
+  - state-management-riverpod   # правила состояния: один ViewModel, один путь записи
   - flutter-riverpod-expert
   # вёрстка
   - flutter-building-layouts
