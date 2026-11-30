@@ -1311,3 +1311,10 @@ postgres-pro	curated: jeffallan/claude-skills			Advanced Postgres: JSONB, perfor
 postgresql-optimization	curated: github/awesome-copilot			Query and index optimization for PostgreSQL: EXPLAIN plans, index selection, avoiding sequential scans on large tables.
 postgresql-code-review	curated: github/awesome-copilot			Review checklist for PostgreSQL code: DDL style, constraints, indexes, security of functions, migrations.
 database-optimizer	curated: jeffallan/claude-skills			Database performance work: query optimization, index strategies, tuning parameters, monitoring analysis (Postgres and MySQL).
+ponytail	curated: DietrichGebert/ponytail	0.1.0		Lazy senior dev mode: smallest change that fully solves the task, plus a one-read reply. Base mode for any coding task.
+ponytail-audit	curated: DietrichGebert/ponytail	0.1.0		Whole-repo quality audit: bugs, security holes, load risks, untested risky code, slow paths, what to delete/merge/split.
+ponytail-debt	curated: DietrichGebert/ponytail	0.1.0		Debt ledger: lists every shortcut:/ponytail: comment. Read-only one-shot report.
+ponytail-gain	curated: DietrichGebert/ponytail	0.1.0		Shows ponytail's measured savings (code, cost, speed) from the benchmark. One-shot display.
+ponytail-help	curated: DietrichGebert/ponytail	0.1.0		Quick reference for ponytail levels, skills and commands.
+ponytail-review	curated: DietrichGebert/ponytail	0.1.0		Quality review of a change: logic, safety, load, tests, speed, every line needed.
+phone-harness	curated: phone-harness/phone-harness	0.3.3		Control a real phone (Android via adb, iPhone via macOS mirroring, cloud phones): screen() text tree, tap, type, swipe, shell. CLI installed as uv tool phone-harness.
