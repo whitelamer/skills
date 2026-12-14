@@ -1,0 +1,9 @@
+# Манифест: какие скилы нужны этому проекту.
+# Установка: ~/Sources/Self_Dev/skills/sync.sh install wifi_optic_head_wiki
+
+project: wifi_optic_head_wiki
+path: ~/Sources/MeraQ_signal/wifi_optic_head_wiki
+stack: "Markdown, git"
+description: "Вики оптоголовки: прошивка, протокол, железо, обслуживание"
+skills:
+  - forgejo-wiki-publish

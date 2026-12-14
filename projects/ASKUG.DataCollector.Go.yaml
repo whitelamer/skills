@@ -1,0 +1,19 @@
+# Манифест: какие скилы нужны этому проекту.
+# Установка: ~/Sources/Self_Dev/skills/sync.sh install ASKUG.DataCollector.Go
+#
+# Сборщик на Go: модемы → драйвер mera_q_driver → PostgreSQL АСКУГ.
+# Драйвер — единственный источник знания о приборе (AGENTS.md репозитория):
+# Modbus, идентификация, декодирование архивов, коды НС не переписываются.
+# Разбор сырых архивов (raw → типизированные таблицы) — задача этого проекта.
+
+project: ASKUG.DataCollector.Go
+path: ~/Sources/MeraQ_signal/ASKUG/ASKUG.DataCollector.Go
+stack: "Go 1.21, PostgreSQL, mera_q_driver"
+description: "Сборщик АСКУГ: сеансы модемов, разбор архивов, запись в PostgreSQL"
+skills:
+  # сборка и отладка
+  - go-build-and-crosscompile
+  - systematic-debugging
+  # база: как писать и как проверять
+  - postgres
+  - postgresql-code-review

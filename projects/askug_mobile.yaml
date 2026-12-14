@@ -5,11 +5,14 @@
 # они пригодятся и другим Flutter-проектам, и в репозитории только мешают.
 # sync.sh ставит копии в <проект>/.agents/skills/<имя> — этот путь сканирует OpenCode;
 # .agents/ в репозиторий не попадает (.gitignore).
+#
+# Роли (***решено***): две — специалист сервиса/поставщика и абонент.
+# Манифест долго описывал только абонента — это пропуск при составлении.
 
 project: askug_mobile
-path: ~/Sources/MeraQ_signal/ASKUG.mobile.apk
+path: ~/Sources/MeraQ_signal/ASKUG/ASKUG.mobile.apk
 stack: "Flutter 3.50, Dart 3.14, Riverpod, Android"
-description: "Мера Газ — приложение абонента умных узлов учёта газа (Мера Кью)"
+description: "Приложение сервисного и технического мониторинга приборов учёта (Мера Кью), две роли: специалист и абонент"
 skills:
   # архитектура и структура
   - flutter-apply-architecture-best-practices
@@ -25,5 +28,7 @@ skills:
   # локализация и движение
   - flutter-setup-localization
   - flutter-animating-apps
-  # приёмка
+  # приёмка и выпуск
   - flutter-dart-code-review
+  - flutter-android-release
+  - flutter-app-delivery     # сборка, установка и приёмка на устройстве

@@ -1,0 +1,9 @@
+# Манифест: какие скилы нужны этому проекту.
+# Установка: ~/Sources/Self_Dev/skills/sync.sh install askug_mobile_wiki
+
+project: askug_mobile_wiki
+path: ~/Sources/workspace/askug_mobile_wiki
+stack: "Markdown, git"
+description: "Вики приложения и API: архитектура, протоколы, база, план, открытые вопросы"
+skills:
+  - forgejo-wiki-publish

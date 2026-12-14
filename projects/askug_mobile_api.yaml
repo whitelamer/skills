@@ -5,10 +5,13 @@
 # набора — про Postgres: планы запросов, индексы, ревью SQL, тюнинг.
 # Скилы лежат в библиотеке (skills/curated/), в репозитории их нет:
 # sync.sh ставит копии в <проект>/.agents/skills/<имя>, .agents/ в .gitignore.
+#
+# Версия БД (***решено***): не пинаем — тест идёт на win183, там PostgreSQL 16.4.
+# В проде та же версия; «18/latest» из раннего описания — не цель, а пожелание.
 
 project: askug_mobile_api
-path: ~/Sources/MeraQ_signal/ASKUG.mobile.api
-stack: "C#/.NET 10, ASP.NET Minimal API, Npgsql+Dapper, PostgreSQL 18"
+path: ~/Sources/MeraQ_signal/ASKUG/ASKUG.mobile.api
+stack: "C#/.NET 10, ASP.NET Minimal API, Npgsql+Dapper, PostgreSQL 16.4 (тест win183)"
 description: "REST API приложения «Мера Газ» над АСКУГ (толстая БД, тонкий API)"
 skills:
   # Postgres: как писать и как проверять

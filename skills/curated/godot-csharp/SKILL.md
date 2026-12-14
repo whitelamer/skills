@@ -163,6 +163,7 @@ private void OnDied() => GD.Print("entity died");
 - For export attribute variants (`[ExportGroup]`, ranges, typed arrays), async with
   `await ToSignal(...)`, `Godot.Collections` vs System collections, custom Resources in
   C#, and project/build setup, read `references/csharp-setup-and-interop.md`.
+- For Android C# export pitfalls (`.NET 9 SDK`, `exclude_filter`, `dotnet/embed_build_outputs`, build errors, `.NET assemblies not found`), read `references/android-export.md`.
 
 ## Related skills
 

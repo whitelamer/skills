@@ -1,0 +1,13 @@
+# Манифест: какие скилы нужны этому проекту.
+# Установка: ~/Sources/Self_Dev/skills/sync.sh install wifi_optic_update_server
+#
+# Локальный сервер обновлений прошивки головки: только стандартная библиотека Python,
+# манифест собирается на каждый запрос из каталога firmware/.
+
+project: wifi_optic_update_server
+path: ~/Sources/MeraQ_signal/wifi_optic_update_server
+stack: "Python 3 (stdlib), HTTP"
+description: "Сервер обновлений прошивки головки: манифест, SHA-256, раздача образа"
+skills:
+  - modern-python
+  - ruff
